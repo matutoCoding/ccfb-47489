@@ -1,0 +1,21 @@
+{
+  "name": "river-table-pour-sim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "实木树脂河流桌浇筑仿真工坊（TypeScript + WebGPU + IndexedDB）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsx test/physics.test.ts && tsx test/sim.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@webgpu/types": "^0.1.74",
+    "playwright-core": "^1.65.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
